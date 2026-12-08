@@ -1,0 +1,153 @@
+[
+  {
+    "area": 36.8,
+    "price": 107.1,
+    "split": "test"
+  },
+  {
+    "area": 46.1,
+    "price": 134.0,
+    "split": "train"
+  },
+  {
+    "area": 46.8,
+    "price": 121.5,
+    "split": "train"
+  },
+  {
+    "area": 48.8,
+    "price": 116.7,
+    "split": "train"
+  },
+  {
+    "area": 56.3,
+    "price": 128.0,
+    "split": "train"
+  },
+  {
+    "area": 59.6,
+    "price": 144.7,
+    "split": "test"
+  },
+  {
+    "area": 65.4,
+    "price": 160.6,
+    "split": "train"
+  },
+  {
+    "area": 62.5,
+    "price": 164.2,
+    "split": "train"
+  },
+  {
+    "area": null,
+    "price": 191.7,
+    "split": "train"
+  },
+  {
+    "area": 75.2,
+    "price": 205.2,
+    "split": "train"
+  },
+  {
+    "area": 73.6,
+    "price": 185.9,
+    "split": "test"
+  },
+  {
+    "area": 85.7,
+    "price": 207.9,
+    "split": "train"
+  },
+  {
+    "area": 89.4,
+    "price": 223.7,
+    "split": "train"
+  },
+  {
+    "area": 92.3,
+    "price": 245.9,
+    "split": "train"
+  },
+  {
+    "area": 90.3,
+    "price": 217.8,
+    "split": "train"
+  },
+  {
+    "area": 102.1,
+    "price": 240.7,
+    "split": "test"
+  },
+  {
+    "area": 103.9,
+    "price": 254.6,
+    "split": "train"
+  },
+  {
+    "area": 104.2,
+    "price": 610,
+    "split": "train",
+    "typo": true
+  },
+  {
+    "area": 111.2,
+    "price": 259.7,
+    "split": "train"
+  },
+  {
+    "area": 117.9,
+    "price": 275.3,
+    "split": "train"
+  },
+  {
+    "area": 121.5,
+    "price": 285.8,
+    "split": "test"
+  },
+  {
+    "area": 123.7,
+    "price": 299.8,
+    "split": "train"
+  },
+  {
+    "area": 125.1,
+    "price": 288.1,
+    "split": "train"
+  },
+  {
+    "area": 128.9,
+    "price": 291.3,
+    "split": "train"
+  },
+  {
+    "area": 129.2,
+    "price": 314.3,
+    "split": "train"
+  },
+  {
+    "area": 140.3,
+    "price": 339.4,
+    "split": "test"
+  },
+  {
+    "area": 141.3,
+    "price": 330.1,
+    "split": "train"
+  },
+  {
+    "area": 149.8,
+    "price": 332.9,
+    "split": "train"
+  },
+  {
+    "area": 151.6,
+    "price": 349.7,
+    "split": "train"
+  },
+  {
+    "area": 149.7,
+    "price": 355.2,
+    "split": "train"
+  }
+]

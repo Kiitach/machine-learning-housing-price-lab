@@ -1,0 +1,19 @@
+{
+  "raw_n": 30,
+  "source_train_n": 24,
+  "source_test_n": 6,
+  "missing_area_ids": [
+    8
+  ],
+  "source_typo_ids": [
+    17
+  ],
+  "data_sha256": "46cfeac2be0de2cb42f4b3024abd118fd31fb65fc58f042bddc2ef92783cb647",
+  "data_unchanged": true,
+  "python": "3.14.10",
+  "packages": {
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.68.0"
+  }
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.playwright-cli/
+references/course-index.html
+references/data.json
+references/machine-learning-lab.zip
+references/offline/
+report/*_机器学习实验报告.md
+verification/*local*
+*.log
+
