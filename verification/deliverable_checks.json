@@ -1,0 +1,9 @@
+{
+  "report_chinese_characters": 1670,
+  "count_method": "第1—7节，排除代码块和图片链接，统计汉字；包含标题、表格及图题",
+  "report_embedded_images": 5,
+  "project_screenshots": 4,
+  "experiment_figures": 5,
+  "experiment_runs": 99,
+  "checks": "passed"
+}

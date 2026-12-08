@@ -13,4 +13,3 @@ def regression_metrics(actual, predicted):
     denominator = float(np.sum((actual - actual.mean()) ** 2))
     return {"mae": float(np.mean(abs(error))), "mse": mse, "rmse": mse ** 0.5,
             "r2": 1 - float(np.sum(error ** 2)) / denominator if denominator else None}
-

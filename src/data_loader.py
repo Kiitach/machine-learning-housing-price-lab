@@ -62,4 +62,3 @@ def add_outliers(train):
     return [dict(r) for r in train] + [
         {"id": -1, "area": 140.0, "price": 650.0, "split": "train", "synthetic": True},
         {"id": -2, "area": 150.0, "price": 700.0, "split": "train", "synthetic": True}]
-

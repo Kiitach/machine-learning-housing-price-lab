@@ -53,4 +53,3 @@ class LinearRegressionGD:
         values = vector([x] if scalar else x, "预测面积")
         result = self.w * values + self.b
         return float(result[0]) if scalar else result
-

@@ -1,0 +1,38 @@
+test_all_missing (test_core.DataTests.test_all_missing) ... ok
+test_detector_ignores_artificial_marker (test_core.DataTests.test_detector_ignores_artificial_marker) ... ok
+test_invalid_count (test_core.DataTests.test_invalid_count) ... ok
+test_invalid_data (test_core.DataTests.test_invalid_data) ... ok
+test_load (test_core.DataTests.test_load) ... ok
+test_no_test_label_leakage (test_core.DataTests.test_no_test_label_leakage) ... ok
+test_original_unchanged (test_core.DataTests.test_original_unchanged) ... ok
+test_seed_reproducible (test_core.DataTests.test_seed_reproducible) ... ok
+test_source_split (test_core.DataTests.test_source_split) ... ok
+test_train_only_imputation (test_core.DataTests.test_train_only_imputation) ... ok
+test_ui_condition_updates (test_core.InterfaceTests.test_ui_condition_updates) ... 2026-12-08 21:48:23.356 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_ui_prediction_and_metrics (test_core.InterfaceTests.test_ui_prediction_and_metrics) ... 2026-12-08 21:48:27.887 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_invalid_metrics (test_core.MetricTests.test_invalid_metrics) ... ok
+test_mae (test_core.MetricTests.test_mae) ... ok
+test_mse (test_core.MetricTests.test_mse) ... ok
+test_perfect_r2 (test_core.MetricTests.test_perfect_r2) ... ok
+test_r2 (test_core.MetricTests.test_r2) ... ok
+test_rmse (test_core.MetricTests.test_rmse) ... ok
+test_undefined_r2 (test_core.MetricTests.test_undefined_r2) ... ok
+test_batch_prediction (test_core.ModelTests.test_batch_prediction) ... ok
+test_constant_feature (test_core.ModelTests.test_constant_feature) ... ok
+test_empty (test_core.ModelTests.test_empty) ... ok
+test_independent_lstsq (test_core.ModelTests.test_independent_lstsq) ... ok
+test_insufficient (test_core.ModelTests.test_insufficient) ... ok
+test_invalid_parameters (test_core.ModelTests.test_invalid_parameters) ... ok
+test_invalid_prediction (test_core.ModelTests.test_invalid_prediction) ... ok
+test_invalid_vectors (test_core.ModelTests.test_invalid_vectors) ... ok
+test_known_line (test_core.ModelTests.test_known_line) ... ok
+test_scalar_prediction (test_core.ModelTests.test_scalar_prediction) ... ok
+test_training_loss_decreases (test_core.ModelTests.test_training_loss_decreases) ... ok
+test_untrained (test_core.ModelTests.test_untrained) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 5.327s
+
+OK

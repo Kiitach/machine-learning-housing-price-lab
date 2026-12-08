@@ -60,4 +60,3 @@ with st.expander("查看自动实验结果与收敛图"):
         st.image(str(ROOT/"results/figures/04_convergence.png"))
     else:
         st.write("运行 python experiments/run_experiments.py 生成结果。")
-

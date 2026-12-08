@@ -1,0 +1,37 @@
+执行日期：2026-12-08（Asia/Shanghai）
+
+【实际验证】
+python experiments/run_experiments.py：完成99组运行、12行汇总、5张图表。
+python -m unittest discover -s tests -v：31 tests，OK；原始输出见test_results.txt。
+覆盖已知直线、单点/批量预测、四指标、非法输入、固定种子、训练测试隔离、原文件不变和Streamlit AppTest。
+python -m pip check：No broken requirements found。
+python verification/check_deliverables.py：报告结构、公式配对、图片引用、篇幅、99组实验、划分ID、哈希及参数校验通过。
+独立最小二乘与梯度下降参数最大差1.42e-13；与教师离线200步MSE和R²一致。
+真实Chromium操作本地Streamlit：100㎡预测238.76，120㎡预测281.95；加入人工异常为323.26；筛选后回到281.95。
+4张PNG项目截图已逐张查看，中文与指标正常；正文引用3张截图及2张实验图。
+
+【远程复现】
+仓库：https://github.com/Kiitach/machine-learning-housing-price-lab
+远程克隆后，用现有虚拟环境运行相同测试和实验，31/31通过（remote_clone_tests.txt），99组重算成功。
+两份raw_results.csv的SHA256均为：
+7d834b733cd893db363fbc77e9a2ac3d7045cc91d4f291b3acbc3204975bf5be。
+这验证同环境远程副本复现，不等于另一系统或全新依赖安装实测。
+仓库初始私有，经用户明确授权公开；API元信息private=false。
+未登录浏览器实际打开仓库，README正常显示且4张图片实际加载。
+GitHub曾出现EOF/schannel中断；有限重试、单次openssl传输后克隆成功；未修改全局网络设置或重写历史。
+本地与远程沿用master。正式身份报告仅保留本地，仓库去身份版不含姓名学号。
+Git清单与文本扫描排除了凭据、环境、缓存、完整参考工程和其他作业。
+GitHub账户展示名及提交作者资料由现有账户设置决定。
+
+【报告与数据】
+网站阅读、Playground操作、代码与报告由AI辅助完成，不代称学生个人经历或掌握程度。
+数据为教师生成/自编教学记录，原始30条（来源训练24/测试6）；排除预标记typo后训练23，1条面积缺失按当前训练中位数填补。
+数据原文件哈希不变；人工异常点动态生成，不覆盖来源；许可副本保留于data/LICENSE-course.txt。
+正文1670汉字，口径为第1—7节，去代码块和图片链接，包含标题、表格与图题。
+同范围非空白字符3351（含数字、英文、公式、Markdown），不作为汉字数。
+唯一一级标题、8个编号章节、图1—5、表1—2；公式符号配对、图片及数字已检查。
+
+【未验证边界】
+Typora或校内提交平台专属渲染、实际提交、教师评分、学生个人掌握程度未验证。
+非Windows系统和全新依赖环境安装未实测；MAD仅在本次人工异常点实验中有效，不能推广保证。
+课程要求覆盖见requirements_mapping.md和final_checklist.md。
